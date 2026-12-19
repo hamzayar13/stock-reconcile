@@ -8,7 +8,7 @@ New open-source projects every week. Each one solves a concrete problem for real
 
 | # | Project | Problem it solves | Stack | Started |
 |---|---------|-------------------|-------|---------|
-| – | _The first project lands soon._ | | | |
+| 1 | [stock-reconcile](projects/stock-reconcile/) | Small shops can't tell what stock is really missing because the stock sheet and the POS export spell products differently; reconciles them safely (sizes are identity, nothing is guessed silently) | Python (stdlib), pytest | 2026-12-19 |
 
 ## How this repo works
 
